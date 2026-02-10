@@ -1,0 +1,2 @@
+# Redirect www to apex domain (configure in Cloudflare DNS as well)
+https://www.kais.ar/* https://kais.ar/:splat 301
